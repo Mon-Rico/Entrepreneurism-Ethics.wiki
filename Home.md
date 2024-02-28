@@ -1,4 +1,4 @@
-Welcome to the Entrepreneurism-Ethics wiki!
+Welcome to the (Company Name Here) wiki!
 
 Click on the Following Links to get Started:
 

@@ -8,7 +8,7 @@ B. Long Term Vision Statement
 
 > 2. Idea Origins: 
 
-> 3. Purpose/Values/Mission: 
+> 3. Purpose/Values/Mission: Our Mission is to provide a (Provide courses to software engineers that may need or want a refresher on specific langauges that their companies use, example: find examples)
 
 > 4. Key Questions: 
 

@@ -1,1 +1,1 @@
-Created by Andrew Lin, Colby Nguyen, Monica Rico, Kathy 
+Created by Andrew Lin | Colby Nguyen | Monica Rico | Kathy 

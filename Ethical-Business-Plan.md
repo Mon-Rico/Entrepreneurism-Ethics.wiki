@@ -4,24 +4,24 @@
 
 # B. Long Term Vision Statement
 
-## 1. Goal: 
+## _1. Goal:_
 
-## 2. Idea Origins: 
+## _2. Idea Origins:_ 
 
-## 3. Purpose/Values/Mission: 
+## _3. Purpose/Values/Mission:_ 
 > Our Mission is to provide a dedicated set amount of time to learn of the capabilities of (Programming languages?). Our company values are Revitalize and Constant Improvement. Our company knows that technology evolves continuously and it's a challenge to stay updated with the latest features and tools that can boost productivity. Our course will introduce these tools/features along with examples on applying them to an example project that the participants can follow along with the speakers. We value constant improvement which ties in very closely with advancing technology. This provides an accessible method to stay updated with the latest tech in the industry.
 
 
-## 4. Key Questions: 
+## _4. Key Questions:_ 
 
 
-# C. Strategy with Ethical Impacts AND Ethical Safeguard
-## C.1 : OKRs 
+# C. Strategy with Ethical Impacts and Ethical Safeguard
+## _C.1 : OKRs_ 
 
-## C.2 : Metrics
+## _C.2 : Metrics_
 
-## C.3 : Ethical Impact(s)/ Issue(s)
+## _C.3 : Ethical Impact(s)/ Issue(s)_
 
-## C.4 : Ethical SafeGuards (Need OKRs)
+## _C.4 : Ethical SafeGuards_ (Need OKRs)
 
 

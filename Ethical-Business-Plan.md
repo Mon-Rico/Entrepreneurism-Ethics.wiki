@@ -1,8 +1,8 @@
-**# A. (Company Name Here)**
+** A. (Company Name Here)**
 
 
 
-**# B. Long Term Vision Statement**
+** B. Long Term Vision Statement**
 
 > 1. Goal: 
 
@@ -14,7 +14,7 @@
 > 4. Key Questions: 
 
 
-**# C. Strategy with Ethical Impacts AND Ethical Safeguard**
+** C. Strategy with Ethical Impacts AND Ethical Safeguard**
 > C.1 : OKRs 
 
 > C.2 : Metrics

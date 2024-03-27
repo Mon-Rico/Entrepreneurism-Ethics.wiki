@@ -8,7 +8,8 @@ B. Long Term Vision Statement
 
 > 2. Idea Origins: 
 
-> 3. Purpose/Values/Mission: Our Mission is to provide a (Provide courses to software engineers that may need or want a refresher on specific langauges that their companies use, example: find examples)
+> 3. Purpose/Values/Mission: Our Mission is to provide a dedicated set amount of time to learn of the capabilities of (Programming languages? IDE?).
+Our company values are Revitalize and Authenticity. Our company knows that technology evolves continuously and it's a challenge to stay updated with the latest features and tools that can boost productivity. Our course will introduce these tools/features along with examples on applying them to potential projects. 
 
 > 4. Key Questions: 
 
@@ -20,6 +21,6 @@ C. Strategy with Ethical Impacts AND Ethical Safeguard
 
 > C.3 : Ethical Impact(s)/ Issue(s)
 
-> C.4 : Ethical SafeGuards 
+> C.4 : Ethical SafeGuards (Need OKRs)
 
 

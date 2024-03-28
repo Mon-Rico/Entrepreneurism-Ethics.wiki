@@ -15,7 +15,7 @@ Generate $50 in revenue
 > A great way to teach students is to make it fun to learn. Each member has an interest in playing and creating games, and using it as a way to teach students how to code. 
 
 ## _3. Purpose/Values/Mission:_ 
-> Our Mission is to provide a dedicated set amount of time to learn of the capabilities of game design. Our company values are Revitalize and Constant Improvement. Our company knows that technology evolves continuously and it's a challenge to stay updated with the latest features and tools that can boost productivity. Our course will introduce these tools/features along with examples on applying them to an example project that the participants can follow along with the speakers. We value constant improvement which ties in very closely with advancing technology. This provides an accessible method to stay updated with the latest features that the software offers.
+> Our Mission is to provide a dedicated set amount of time to learn of the capabilities of game design. Our company values are Revitalize and Constant Improvement. Our company knows that technology evolves continuously and it's a challenge to stay updated with the latest features and tools that can boost creativity and passion for games within the upcoming generations. Our course will introduce these concepts along with examples on applying them to an example project that the participants can follow along with the speakers/instructor. We value constant improvement which ties in very closely with advancing technology. This provides an accessible method to stay updated with the latest features that the software offers.
 
 
 ## _4. Key Questions:_ 

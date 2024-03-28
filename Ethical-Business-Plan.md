@@ -1,4 +1,4 @@
-# A. M.A.C.K INC.
+# A. M.A.C.K INC. or Creative Inc.
 
 
 

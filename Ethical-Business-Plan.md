@@ -1,4 +1,4 @@
-# A. MACK INC.
+# A. M.A.C.K INC.
 
 
 

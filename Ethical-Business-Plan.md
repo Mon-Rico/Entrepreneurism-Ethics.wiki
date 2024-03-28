@@ -26,6 +26,7 @@ Generate $50 in revenue
 ## _C.2 : Metrics_
 
 ## _C.3 : Ethical Impact(s)/ Issue(s)_
+> Potential ethical impacts: Depending on how much input teachers have in games that students are taught to create, issues may arise concerning credit and intellectual property.
 
 ## _C.4 : Ethical SafeGuards_ (Need OKRs)
 

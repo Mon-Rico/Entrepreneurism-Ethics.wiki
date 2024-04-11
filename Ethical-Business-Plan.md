@@ -26,8 +26,20 @@ Generate $50 in revenue
 
 # C. Strategy with Ethical Impacts and Ethical Safeguard
 ## _C.1 : OKRs_ 
+> _OKR1: Objectives
 
-## _C.2 : Metrics_
+> Achieve basic understanding of what your goal is when making the game. Since it is for teaching students and not necessarily a school, we should not set a date in which it has to be published/released. 
+
+> _ OKR2: Key results 
+
+> Generate a game, and be prepared if it doesn’t work out how you wanted it - remember, it should be one of your first game! No need to make it “perfect.” increase game search via third parties, i.e steam. Played by 100 new users. Generate $50 in revenue. 
+
+> _ OKR3: Improve game development
+
+> With the results of at least 50 other users played in games we are able to talk to them about what could improve in their games.
+
+
+## _ C.2 : Metrics_
 
 ## _C.3 : Ethical Impact(s)/ Issue(s)_
 > Potential ethical impacts: Depending on how much input teachers have in games that students are taught to create, issues may arise concerning credit and intellectual property.

@@ -46,7 +46,7 @@ Generate $50 in revenue
 
 ## _C.4 : Ethical SafeGuards_ (Need OKRs)
 
-> OKR1: We would have the students take a survey that ask about what game engines they currently use and which ones they know of. The only pieces of information that are required is their name and age. 
+> OKR1: Regularly create basic course outlines that handle the main features that will be used during the sessions. 
 
 > OKR2: 
 

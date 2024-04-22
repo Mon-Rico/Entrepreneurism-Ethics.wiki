@@ -15,7 +15,7 @@ Generate $50 in revenue
 > A great way to teach students is to make it fun to learn. Each member has an interest in playing and creating games, and using it as a way to teach students how to create their own. In an ever-changing industry with no shortage of new technology, it's important that students are equipped to adapt to these changes. 
 
 ## _3. Purpose/Values/Mission:_ 
-> Our Mission is to provide a dedicated set amount of time to learn of the capabilities of game design. Our company values are Revitalize and Constant Improvement. Our company knows that technology evolves continuously and it's a challenge to stay updated with the latest features and tools that can boost creativity and passion for games within the upcoming generations. Our course will introduce these concepts along with examples on applying them to an example project that the participants can follow along with the speakers/instructor. We value constant improvement which ties in very closely with advancing technology. This provides an accessible method to stay updated with the latest features that the software offers.
+> Our Mission is to provide a dedicated set amount of time to learn of the capabilities of game design. Our company values are Revitalize and Constant Improvement. Our company knows that technology evolves continuously and it's a challenge to stay updated with the latest features and tools that can boost creativity and passion for games within the upcoming generations. Our course will introduce these concepts along with examples on applying them to an example project that the participants can follow along with the speakers/instructor.
 
 
 ## _4. Key Questions:_ 
@@ -32,18 +32,22 @@ Generate $50 in revenue
 
 > _ OKR2: Key results 
 
-> Generate a game, and be prepared if it doesn’t work out how you wanted it - remember, it should be one of your first game! No need to make it “perfect.” increase game search via third parties, i.e steam. Played by 100 new users. Generate $50 in revenue. 
+> Generate a game, and be prepared if it doesn’t work out how you wanted it - remember, it should be one of your first game! No need to make it “perfect.” increase game search via third parties, i.e steam, itch.io, etc. Played by 100 new users. Generate $50 in revenue. 
 
 > _ OKR3: Improve game development
 
 > With the results of at least 50 other users played in games we are able to talk to them about what could improve in their games.
 
 
-## _ C.2 : Metrics_
+## _ C.2 : Metrics _
 
 ## _C.3 : Ethical Impact(s)/ Issue(s)_
 > Potential ethical impacts: Depending on how much input teachers have in games that students are taught to create, issues may arise concerning credit and intellectual property.
 
 ## _C.4 : Ethical SafeGuards_ (Need OKRs)
 
+> OKR1: We would have the students take a survey that ask about what game engines they currently use and which ones they know of. The only pieces of information that are required is their name and age. 
 
+> OKR2: 
+
+> OKR3: 

@@ -39,12 +39,12 @@ Generate $50 in revenue
 > With the results of at least 50 other users played in games we are able to talk to them about what could improve in their games.
 
 
-## _ C.2 : Metrics _
+## _C.2 : Metrics_
 
 ## _C.3 : Ethical Impact(s)/ Issue(s)_
 > Potential ethical impacts: Depending on how much input teachers have in games that students are taught to create, issues may arise concerning credit and intellectual property.
 
-## _C.4 : Ethical SafeGuards_ (Need OKRs)
+## _C.4 : Ethical SafeGuards_ 
 
 > OKR1: Regularly create basic course outlines that handle the main features that will be used during the sessions. Therefore we train our teachers to know how to navigate said software.
 

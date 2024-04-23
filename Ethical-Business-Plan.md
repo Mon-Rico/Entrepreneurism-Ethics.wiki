@@ -46,8 +46,8 @@ Generate $50 in revenue
 
 ## _C.4 : Ethical SafeGuards_ (Need OKRs)
 
-> OKR1: Regularly create basic course outlines that handle the main features that will be used during the sessions. 
+> OKR1: Regularly create basic course outlines that handle the main features that will be used during the sessions. Therefore we train our teachers to know how to navigate said software.
 
-> OKR2: 
+> OKR2: Collection of student data from survey limited to name. Survey's purpose is to show how much a student knows about specific game engines such as Godot, Unity, Unreal, etc.
 
-> OKR3: 
+> OKR3: Reach out to the Education district about offering summer programs for middle and high school students. 

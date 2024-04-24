@@ -3,7 +3,7 @@ What we want to be thought of to other people's perspective of this company, is 
 
 
 ## B. MOTIVATION
-
+> Our team enjoys playing video games, with each to our own respective genre. One mutual feeling we share is how immerse we feel when playing them. We agree that future generations should also have the opportunity to feel that experience which would cause a chain reaction. Many games such as Call Of Duty series, Helldivers 2, The Witcher game series, etc. each have their own worlds that leave a lasting feeling and create memories between players. We want to give the chance for interested developers to fuel their passion for creating video games and share it with all types of communities. 
 
 ## C. Company's Cultural Summary:
 

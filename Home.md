@@ -1,4 +1,4 @@
-Welcome to the (Company Name Here) wiki!
+Welcome to the Creative INC. wiki!
 
 Click on the Following Links to get Started:
 

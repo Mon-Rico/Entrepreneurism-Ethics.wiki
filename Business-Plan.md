@@ -40,11 +40,14 @@ Generate $50 in revenue
 
 
 ## _C.2 : Metrics_
+> To measure the success of our OKRs, we first need to who wants to learn programming first. It can be learned to all ages, and if they want to learn how to code and then eventually crate a game, we are here to give the foundations for that. We don't particularly want to set a deadline of when the game development, and just want the programmer to give updates every week or two weeks; mostly at their own pace. We don't need to make the game perfect, if you're just starting to learn how to code or create a game, there can be many flaws, and programmers need to accept that. Once we are able to gave opinions of other users that play our games and get feedback from them, if the programmer wants to go further into developing the game, then they can (if they decide to do so) work more on that game and make it more interesting and fun, not just for the users, but for the programmers themselves also.
 
 ## _C.3 : Ethical Impact(s)/ Issue(s)_
 > Potential ethical impacts: Depending on how much input teachers have in games that students are taught to create, issues may arise concerning credit and intellectual property.
 
 ## _C.4 : Ethical SafeGuards_ 
+>
+
 
 > OKR1: Regularly create basic course outlines that handle the main features that will be used during the sessions. Therefore we train our teachers to know how to navigate said software.
 

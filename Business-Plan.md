@@ -1,15 +1,13 @@
 # A. Creative Inc.
 
-
-
 # B. Long Term Vision Statement
 
 ## _1. Goal:_
 > Achieve basic understanding of what your goal is when making the game.
-Since it is for teaching students and not necessarily a school, we should not set a date in which it has to be published/released. Key results
-Generate a game, and be prepared if it doesn’t work out how you wanted it - remember, it should be one of your first game! No need to make it “perfect.” Increase game search via third parties, i.e steam.
-Played by 100 new users.
-Generate $50 in revenue
+Since it is for teaching students and not necessarily a school, we should not set a date in which it has to be published/released. 
+
+Key results
+Generate a game, and be prepared if it doesn’t work out how you wanted it - remember, it should be one of your first game! No need to make it “perfect.” Increase game search via third parties, i.e steam. If possible played by 100 new users, get feedback from them, and update our games to make it fun for them and us as well. 
 
 ## _2. Idea Origins:_ 
 > A great way to teach students is to make it fun to learn. Each member has an interest in playing and creating games, and using it as a way to teach students how to create their own. In an ever-changing industry with no shortage of new technology, it's important that students are equipped to adapt to these changes. 
@@ -32,7 +30,7 @@ Generate $50 in revenue
 
 > _ OKR2: Key results 
 
-> Generate a game, and be prepared if it doesn’t work out how you wanted it - remember, it should be one of your first game! No need to make it “perfect.” increase game search via third parties, i.e steam, itch.io, etc. Played by 100 new users. Generate $50 in revenue. 
+> Generate a game, and be prepared if it doesn’t work out how you wanted it - remember, it should be one of your first game! No need to make it “perfect.” increase game search via third parties, i.e steam, itch.io, etc. Played by 100 new users and update our games if we were able to get feedback from other users.  
 
 > _ OKR3: Improve game development
 

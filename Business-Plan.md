@@ -46,7 +46,7 @@ Generate $50 in revenue
 > Potential ethical impacts: Depending on how much input teachers have in games that students are taught to create, issues may arise concerning credit and intellectual property.
 
 ## _C.4 : Ethical SafeGuards_ 
-> How to avoid or reduce impacts of the company is obviously not trying to have programmers be stressed and burnt out while creating their games. 
+> To avoid or reduce impacts of the company is obviously not trying to have programmers be stressed and burnt out while creating their games. We want to have a safe and easy environment where we don't want to stress the programmers to make their games "perfect. No games are perfect, there are bugs and glitches in every games. We just need to make updates if the programmer wishes to continue updating their games. Again, we are mostly helping people learn how to code while also teaching people how to learn to make games if they see their future in creating games that they and others would enjoy.  
 
 
 > OKR1: Regularly create basic course outlines that handle the main features that will be used during the sessions. Therefore we train our teachers to know how to navigate said software.

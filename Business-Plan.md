@@ -1,6 +1,8 @@
 # A. Creative Inc.
 
 # B. Long Term Vision Statement
+We wanted to create a place in where if some people and students' did not want to join a "known" company or agency that may give them more pressure to learn how to code and create games. We want to make people who join would get inspiration to become a programmer, or anything in the computer field.
+
 
 ## _1. Goal:_
 > Achieve basic understanding of what your goal is when making the game.

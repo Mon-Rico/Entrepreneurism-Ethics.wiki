@@ -4,7 +4,7 @@
 
 ## _1. Goal:_
 > Achieve basic understanding of what your goal is when making the game.
-Since it is for teaching students and not necessarily a school, we should not set a date in which it has to be published/released. 
+Since it is for teaching students and not necessarily a full time school, we should not set a date in which it has to be published/released. 
 
 Key results
 Generate a game, and be prepared if it doesn’t work out how you wanted it - remember, it should be one of your first game! No need to make it “perfect.” Increase game search via third parties, i.e steam. If possible played by 100 new users, get feedback from them, and update our games to make it fun for them and us as well. 
